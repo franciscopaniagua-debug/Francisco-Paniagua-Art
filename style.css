@@ -1,0 +1,30 @@
+body {
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 12px;
+    margin-bottom: 40px;
+    background-color: #dad9d9;
+}
+
+#header {
+  width: 40%;
+  max-width: 1024px;
+  height: 350px;
+  object-fit: cover;
+  object-position: center;
+  margin: 0 auto;
+}
+
+h2 {
+  color: #2296af;
+}
+
+p {
+  font-family: sans-serif;
+}
+
+#footer {
+  padding: 20px;
+  margin-bottom: 2px;
+  text-align: center;
+}
